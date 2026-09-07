@@ -1,0 +1,70 @@
+.resume-page {
+  min-height: 100vh;
+  padding-top: 64px;
+  padding-bottom: 100px;
+}
+
+.resume-page__header {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.resume-page__back {
+  display: inline-block;
+  font-size: 0.88rem;
+  color: var(--text-dim);
+  margin-bottom: 32px;
+  transition: color 0.25s ease;
+}
+
+.resume-page__back:hover {
+  color: var(--accent-bright);
+}
+
+.resume-page__heading h1 {
+  font-size: clamp(1.8rem, 3.4vw, 2.4rem);
+  color: var(--text);
+}
+
+.resume-page__heading p {
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+.resume-page__actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.resume-page__viewer {
+  width: 100%;
+  height: 85vh;
+  min-height: 500px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: #fff;
+}
+
+.resume-page__fallback {
+  width: 100%;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  color: var(--text-dim);
+  text-align: center;
+  padding: 40px;
+}
+
+@media (max-width: 640px) {
+  .resume-page__viewer {
+    height: 70vh;
+  }
+}

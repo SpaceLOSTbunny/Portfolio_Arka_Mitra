@@ -1,0 +1,48 @@
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.edu-card {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 30px 28px;
+  transition: transform 0.35s var(--ease), border-color 0.3s ease;
+}
+
+.edu-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--line-strong);
+}
+
+.edu-card__duration {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent);
+}
+
+.edu-card h3 {
+  font-size: 1.2rem;
+  color: var(--text);
+  margin: 12px 0 8px;
+  line-height: 1.35;
+}
+
+.edu-card__school {
+  color: var(--text-dim);
+  font-size: 0.95rem;
+}
+
+.edu-card__location {
+  color: var(--text-faint);
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+@media (max-width: 700px) {
+  .edu-grid {
+    grid-template-columns: 1fr;
+  }
+}
