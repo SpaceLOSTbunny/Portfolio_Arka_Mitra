@@ -16,7 +16,8 @@ export const projects = [
       "Responsive, interactive UI",
     ],
     github: null,
-    live: null,
+    live: "https://mellow-hotteok-cefb92.netlify.app/",
+    image: "/assets/projects/frontend-forge.png",
   },
   {
     id: "brew-and-bloom",
@@ -34,7 +35,8 @@ export const projects = [
       "Animated SVG graphics",
     ],
     github: null,
-    live: null,
+    live: "https://charming-eclair-01f3b2.netlify.app/",
+    image: "/assets/projects/brew-and-bloom.png",
   },
   {
     id: "personal-portfolio",
@@ -51,6 +53,24 @@ export const projects = [
       "Dedicated resume viewer",
     ],
     github: null,
-    live: null,
+    live: "https://famous-heliotrope-934b87.netlify.app/",
+    image: "/assets/projects/personal-portfolio.png",
+  },
+  {
+    id: "night-city-attendance-checker",
+    number: "04",
+    name: "NIGHT_CITY // ATTENDANCE_CHECKER_V2.077",
+    subtitle: "Cyberpunk-Themed Attendance Management Interface",
+    description:
+      "A cyberpunk-themed attendance management interface for student identification and real-time attendance logging, built around a bold, neon-inspired visual style.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    features: [
+      "Student identification flow",
+      "Real-time attendance logging",
+      "Cyberpunk-inspired visual theme",
+    ],
+    github: null,
+    live: "https://leafy-praline-be77af.netlify.app/",
+    image: "/assets/projects/night-city.png",
   },
 ];

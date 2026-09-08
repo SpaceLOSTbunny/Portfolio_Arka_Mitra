@@ -29,6 +29,14 @@ function useTilt() {
 }
 
 function ProjectPreview({ project }) {
+  if (project.image) {
+    return (
+      <div className="project-preview project-preview--image" aria-hidden="true">
+        <img src={project.image} alt="" loading="lazy" />
+      </div>
+    );
+  }
+
   return (
     <div className="project-preview" aria-hidden="true">
       <div className="project-preview__bar">
