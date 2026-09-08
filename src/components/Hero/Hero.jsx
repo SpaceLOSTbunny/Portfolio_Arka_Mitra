@@ -1,9 +1,11 @@
 import { useRef } from "react";
 import { profile } from "../../data/profile.js";
+import { useReveal } from "../../hooks/useReveal.js";
 import "./Hero.css";
 
 export default function Hero() {
   const heroRef = useRef(null);
+  const revealRef = useReveal();
 
   const handleMouseMove = (e) => {
     const el = heroRef.current;
@@ -19,7 +21,15 @@ export default function Hero() {
   };
 
   return (
-    <section id="home" className="hero" ref={heroRef} onMouseMove={handleMouseMove}>
+    <section
+      id="home"
+      className="hero"
+      ref={(node) => {
+        heroRef.current = node;
+        revealRef.current = node;
+      }}
+      onMouseMove={handleMouseMove}
+    >
       <div className="hero__spotlight" aria-hidden="true" />
       <div className="hero__grid" aria-hidden="true" />
 
