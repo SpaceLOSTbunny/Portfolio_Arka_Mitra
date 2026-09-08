@@ -1,0 +1,128 @@
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  transition: opacity 0.5s var(--ease), visibility 0.5s var(--ease);
+}
+
+.intro--hide {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.intro__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.intro__mark {
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+  opacity: 0;
+  animation: intro-pop 0.6s var(--ease) 0.1s forwards;
+}
+
+.intro__name {
+  display: flex;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--text);
+  letter-spacing: 0.02em;
+}
+
+.intro__name span {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: intro-rise 0.5s var(--ease) forwards;
+}
+
+.intro__name span:nth-child(1) {
+  animation-delay: 0.5s;
+}
+
+.intro__name span:nth-child(2) {
+  animation-delay: 0.68s;
+}
+
+.intro__bar {
+  width: 160px;
+  height: 2px;
+  background: var(--line-strong);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.intro__bar-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--accent);
+  border-radius: 2px;
+  animation: intro-fill 2.2s var(--ease) 0.3s forwards;
+}
+
+.intro__skip {
+  position: absolute;
+  bottom: 32px;
+  right: 32px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--text-dim);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.intro__skip:hover {
+  color: var(--accent-bright);
+  border-color: var(--accent);
+}
+
+@keyframes intro-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes intro-rise {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes intro-fill {
+  to {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro__mark,
+  .intro__name span,
+  .intro__bar-fill {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    width: 100%;
+  }
+}

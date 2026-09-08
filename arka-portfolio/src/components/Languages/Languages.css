@@ -1,0 +1,24 @@
+.languages-section {
+  padding-top: 0;
+}
+
+.languages {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.language-badge {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--text);
+  border: 1px solid var(--line-strong);
+  padding: 10px 20px;
+  border-radius: 999px;
+  transition: border-color 0.25s ease, color 0.25s ease;
+}
+
+.language-badge:hover {
+  border-color: var(--accent);
+  color: var(--accent-bright);
+}
